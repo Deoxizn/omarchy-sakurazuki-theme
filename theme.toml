@@ -1,0 +1,233 @@
+# Sakurazuki, one theme.toml: dark palette, Hyprland borders and shell settings.
+# Legacy colors.toml/shell.toml stay beside this file so older Hexciri/Omarchy can still apply the theme.
+
+[theme]
+name = "Sakurazuki"
+author = "ahmed-z0"
+description = "Dark low-contrast theme built around a sakura wallpaper, near-black plum base, muted rose accents, moonlit blue highlights."
+mode = "dark"
+
+[hyprland]
+active_border = "rgba(b6849dee) rgba(a1809acc) 45deg"
+inactive_border = "rgba(655763aa)"
+
+[colors]
+accent = "#B6849D"
+selection = "#2A2432"
+muted = "#6B5E72"
+background = "#14111A"
+dark_background = "#100D16"
+darker_background = "#0B0911"
+lighter_background = "#43384C"
+foreground = "#D8D0DC"
+dark_foreground = "#6B5E72"
+light_foreground = "#E7DFE9"
+bright_foreground = "#E7DFE9"
+cursor = "#D8D0DC"
+selection_foreground = "#D8D0DC"
+selection_background = "#2A2432"
+bg = "#14111A"
+dark_bg = "#100D16"
+darker_bg = "#0B0911"
+lighter_bg = "#43384C"
+fg = "#D8D0DC"
+dark_fg = "#6B5E72"
+light_fg = "#E7DFE9"
+bright_fg = "#E7DFE9"
+color0 = "#14111A"
+color1 = "#8D5F74"
+color2 = "#6F7B8F"
+color3 = "#9A84A2"
+color4 = "#A87692"
+color5 = "#947598"
+color6 = "#7E95C1"
+color7 = "#E7DFE9"
+color8 = "#6B5E72"
+color9 = "#B57A92"
+color10 = "#8791AE"
+color11 = "#BEA2C7"
+color12 = "#C994B3"
+color13 = "#C3A5CA"
+color14 = "#94ABD1"
+color15 = "#D8D0DC"
+active_border_color = "#B6849D"
+active_tab_background = "#B6849D"
+red = "#8D5F74"
+yellow = "#9A84A2"
+orange = "#B57A92"
+green = "#6F7B8F"
+cyan = "#7E95C1"
+blue = "#A87692"
+magenta = "#947598"
+brown = "#BEA2C7"
+purple = "#947598"
+bright_red = "#B57A92"
+bright_yellow = "#BEA2C7"
+bright_green = "#8791AE"
+bright_cyan = "#94ABD1"
+bright_blue = "#C994B3"
+bright_magenta = "#C3A5CA"
+
+[shell.bar]
+background = "#14111A"
+background_alpha = 1.0
+text = "#D8D0DC"
+active = "#B6849D"
+scale_with_font = true
+size_horizontal = 28
+size_vertical = 30
+
+[shell.hyprland]
+active_border = "rgb(B6849D) rgb(C994B3) rgb(8D5F74) 45deg"
+active_border_foreground = "rgb(94ABD1) rgb(D8D0DC) rgb(C994B3) 45deg"
+
+[shell.controls]
+normal_color = "#D8D0DC"
+normal_fill_alpha = 0.04
+normal_border = "#6B5E72"
+normal_border_width = 1
+normal_border_alpha = 0.32
+hover_cursor_color = "#E7DFE9"
+hover_cursor_fill_alpha = 0.08
+hover_cursor_border = "#94ABD1"
+hover_cursor_border_width = 1
+hover_cursor_border_alpha = 0.44
+focus_color = "#E7DFE9"
+focus_fill_alpha = 0.1
+focus_border = "#C994B3"
+focus_border_width = 1
+focus_border_alpha = 0.72
+selected_color = "#E7DFE9"
+selected_fill_alpha = 0.16
+selected_border = "#B6849D"
+selected_border_width = 1
+selected_border_alpha = 0.62
+pressed_color = "#E7DFE9"
+pressed_fill_alpha = 0.22
+selection_color = "#C994B3"
+selection_fill_alpha = 0.36
+
+[shell.spacing]
+scale = 1.0
+scale_with_font = true
+control_gap = 8
+control_padding_x = 10
+control_padding_y = 6
+input_padding_y = 7
+control_height = 28
+popup_row_height = 29
+row_gap = 7
+row_padding_x = 12
+label_gap = 4
+panel_gap = 14
+panel_padding = 18
+popup_padding = 14
+dropdown_width = 244
+searchable_dropdown_width = 264
+number_field_width = 120
+searchable_popup_min_height = 222
+
+[shell.font]
+base_size = 12
+caption = 10
+body_small = 11
+body = 12
+subtitle = 13
+title = 14
+heading = 16
+display = 24
+display_large = 28
+icon_small = 11
+icon = 14
+icon_large = 18
+
+[shell.popups]
+background = "#1e1b27"
+background_alpha = 0.94
+text = "#D8D0DC"
+border = "hyprland.active-border"
+border_alpha = 0.82
+border_width = 1
+
+[shell.tooltip]
+background = "#14111A"
+background_alpha = 0.96
+text = "#E7DFE9"
+border = "#94ABD1"
+border_alpha = 0.72
+
+[shell.notifications]
+background = "#1e1b27"
+background_alpha = 0.95
+text = "#D8D0DC"
+border = "hyprland.active-border"
+border_alpha = 0.88
+border_width = 1
+countdown = "#C994B3"
+
+[shell.launcher]
+background = "#1e1b27"
+background_alpha = 0.91
+text = "#D8D0DC"
+border = "hyprland.active-border"
+border_alpha = 0.82
+border_width = 2
+scrim = "#14111A"
+scrim_alpha = 0.58
+selected_background = "#2A2432"
+selected_background_alpha = 0.84
+selected_text = "#94ABD1"
+selected_border = "#B6849D"
+selected_border_alpha = 0.88
+selected_border_width = "1 0"
+selected_border_width_left = 6
+
+[shell.menu]
+background = "#1e1b27"
+background_alpha = 0.93
+text = "#D8D0DC"
+border = "hyprland.active-border"
+border_alpha = 0.78
+border_width = 2
+scrim = "#14111A"
+scrim_alpha = 0.52
+selected_background = "#2A2432"
+selected_background_alpha = 0.76
+selected_text = "#E7DFE9"
+selected_border = "hyprland.active-border"
+selected_border_alpha = 0.94
+selected_border_width = "0 0 1 4"
+
+[shell.polkit]
+background = "#1e1b27"
+background_alpha = 0.97
+text = "#E7DFE9"
+text_error = "#B57A92"
+border = "hyprland.active-border"
+border_error = "#B57A92"
+border_alpha = 0.94
+scrim = "#14111A"
+scrim_alpha = 0.62
+accent = "#B6849D"
+
+[shell.lock]
+background = "#1e1b27"
+background_alpha = 0.82
+text = "#E8E2EE"
+placeholder = "#B29AAA"
+text_error = "#B57A92"
+border = "#B6849D"
+border_active = "hyprland.active-border"
+border_error = "#B57A92"
+border_alpha = 0.92
+selection = "#94ABD1"
+selection_alpha = 0.42
+
+[shell.image-picker]
+scrim = "#14111A"
+scrim_alpha = 0.58
+text = "#E7DFE9"
+selected_border = "#B6849D"
+selected_border_alpha = 1.0
+unselected_border = "#6B5E72"
+unselected_border_alpha = 0.34
